@@ -1,0 +1,53 @@
+────────────────────────────────────────
+FROM: tom.wells@nexuscorp.com
+TO: sarah.mitchell@techbridge.com
+DATE: 2024-06-13 | 3:42 PM
+SUBJECT: RE: CRM Phase 2 — Scope Addition Request
+
+Sarah,
+
+Following our last call, I want to formally request the addition of a Customer
+Onboarding Wizard to the project scope. Our sales team needs this before go-live.
+Key requirements:
+  - Multi-step form (5 steps)
+  - Integration with Salesforce lead creation
+  - Email confirmation trigger on completion
+
+This is now a must-have from the business side. Please let me know the impact
+on timeline and cost.
+
+Regards,
+Tom Wells | Head of Operations, Nexus Corp
+
+────────────────────────────────────────
+FROM: sarah.mitchell@techbridge.com
+TO: tom.wells@nexuscorp.com
+DATE: 2024-06-13 | 5:10 PM
+SUBJECT: RE: CRM Phase 2 — Scope Addition Request
+
+Hi Tom,
+
+Acknowledged. I will raise a formal Change Request by Friday. Preliminary
+assessment: +3 weeks to timeline, estimated cost $18,000–$22,000.
+
+I will confirm after the team reviews it tomorrow.
+
+Best,
+Sarah Mitchell | Project Manager, TechBridge Solutions
+
+────────────────────────────────────────
+FROM: james.okafor@techbridge.com
+TO: sarah.mitchell@techbridge.com
+DATE: 2024-06-14 | 9:55 AM
+SUBJECT: Salesforce API Issue — Needs Escalation
+
+Sarah,
+
+The Salesforce connector keeps hitting the 429 rate limit during batch sync.
+Tried exponential backoff but the daily API limit (15,000 calls) is being
+exhausted in 4 hours. We either need a Salesforce API limit increase from the
+client, or we redesign the sync to be event-driven rather than batch.
+
+This is blocking the data migration milestone.
+
+— James

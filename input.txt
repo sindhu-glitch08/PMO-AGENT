@@ -1,0 +1,7 @@
+Inputs:
+  - Meeting Recordings (transcript text)
+  - SOW/Scope Documents
+  - Kick Off Meeting Notes
+  - Email Threads
+  - Teams/SharePoint content
+  - Integration Event Logs / Error logs

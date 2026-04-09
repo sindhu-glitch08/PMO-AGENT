@@ -1,0 +1,32 @@
+STATEMENT OF WORK — CRM Integration Phase 2
+Client: Nexus Corp | Vendor: TechBridge Solutions
+Effective Date: 2024-05-01 | Version: 1.2
+
+1. PROJECT OBJECTIVE
+   Integrate Salesforce CRM and HubSpot with the client's internal ERP system.
+
+2. IN-SCOPE DELIVERABLES
+   - Data migration: 50,000+ customer records from legacy system to Salesforce
+   - API connectors: Salesforce REST API, HubSpot API v3
+   - Reporting dashboard: Power BI integration with 5 standard reports
+   - User training: 2 sessions for 30 end-users
+
+3. OUT OF SCOPE
+   - Mobile application development
+   - Custom onboarding workflows (per original agreement)
+   - Third-party integrations beyond Salesforce and HubSpot
+
+4. TIMELINE
+   - Phase 2 Start: 2024-06-01
+   - UAT: 2024-08-15
+   - Go-Live: 2024-09-30
+   - Total Duration: 17 weeks
+
+5. BUDGET
+   - Fixed Fee: $150,000 USD
+   - Change requests billed at $120/hour
+
+6. ASSUMPTIONS
+   - Client provides clean data export by Week 2
+   - Client IT team available for environment setup
+   - No changes to Salesforce API during project lifecycle

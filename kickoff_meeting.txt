@@ -1,0 +1,34 @@
+KICK-OFF MEETING NOTES
+Project: CRM Integration Phase 2
+Date: 2024-06-01 | Location: MS Teams
+Facilitator: Sarah Mitchell (PM)
+
+ATTENDEES
+- Sarah Mitchell — Project Manager, TechBridge
+- James Okafor — Dev Lead, TechBridge
+- Priya Sharma — Business Analyst, TechBridge
+- Tom Wells — Stakeholder, Nexus Corp
+- Linda Park — IT Lead, Nexus Corp
+
+KEY DISCUSSION POINTS
+1. Project goals confirmed: migrate data, connect APIs, deliver dashboard
+2. Linda confirmed dev environment will be ready by 2024-06-08
+3. Data export from legacy system expected by 2024-06-14
+
+RISKS IDENTIFIED
+- Data quality: legacy records have inconsistent formatting
+- Salesforce API: sandbox access delays reported by James
+- Resource risk: James is shared with another project until June 30
+
+ASSUMPTIONS CONFIRMED
+- Client will assign a dedicated UAT team of 5 members
+- No public holidays will affect the sprint schedule
+- Salesforce licenses are already provisioned for all users
+
+ACTION ITEMS
+- Sarah: Share project plan on SharePoint by 2024-06-03
+- Linda: Provide VPN access and credentials by 2024-06-07
+- Priya: Complete BRD v2 by 2024-06-10
+- James: Set up local dev environment by 2024-06-08
+
+NEXT MEETING: 2024-06-08 Sprint 1 Planning

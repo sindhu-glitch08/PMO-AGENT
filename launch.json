@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Run PMO Agent",
+    "type": "python",
+    "request": "launch",
+    "program": "${workspaceFolder}/pmo_agent.py",
+    "env": { "ANTHROPIC_API_KEY": "sk-ant-api03-vEy...JQAA" }
+  }]
+}

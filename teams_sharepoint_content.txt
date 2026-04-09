@@ -1,0 +1,29 @@
+MICROSOFT TEAMS — Channel: CRM-Phase2-General
+────────────────────────────────────────
+[2024-06-14 08:30] James Okafor:
+  Morning team — API rate limit issue is still happening. Logged it in the
+  RAID sheet. Linda, can you check if Nexus Corp can raise the Salesforce limit?
+
+[2024-06-14 08:45] Linda Park:
+  On it. Will contact our Salesforce admin today. ETA on response: 24–48 hrs.
+
+[2024-06-14 09:00] Priya Sharma:
+  BRD v2 is uploaded to SharePoint. Please review by EOD tomorrow.
+  Link: /Projects/CRM-Phase2/Requirements/BRD_v2.0.docx
+
+[2024-06-14 10:15] Sarah Mitchell:
+  Thanks Priya. Reminder — Sprint 2 planning is tomorrow at 10 AM.
+  Tom has confirmed the onboarding wizard is a P1 requirement.
+
+[2024-06-14 11:30] James Okafor:
+  Quick update — HubSpot sync is working fine. 142 duplicates skipped
+  (expected behaviour). Data migration at 98% success rate so far.
+
+────────────────────────────────────────
+SHAREPOINT — /Projects/CRM-Phase2/
+Documents:
+  - BRD_v2.0.docx         (Updated 2024-06-14, Owner: Priya Sharma)
+  - API_Spec_Draft.xlsx   (Updated 2024-06-12, Owner: James Okafor)
+  - DataMapping_v3.xlsx   (Updated 2024-06-10, Owner: Priya Sharma)
+  - ProjectPlan_v1.mpp    (Updated 2024-06-03, Owner: Sarah Mitchell)
+  - SOW_v1.2.docx         (Updated 2024-05-01, Owner: Sarah Mitchell)

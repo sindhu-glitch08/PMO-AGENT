@@ -1,0 +1,19 @@
+Meeting Recording Transcript
+Date: 2024-06-15 | Time: 10:00 AM - 11:30 AM
+Attendees: Sarah Mitchell (PM), James Okafor (Dev Lead), Priya Sharma (BA), Tom Wells (Client)
+
+[00:00] Sarah: Good morning everyone. Today we're reviewing Phase 2 of the CRM Integration project.
+
+[02:15] Tom: We need to add a customer onboarding wizard — this wasn't in the original scope but it's now a business priority.
+
+[05:40] Priya: That will impact the timeline significantly. The original go-live was Q3 but this pushes us to Q4.
+
+[08:10] James: Also flagging that the Salesforce API is hitting rate limits during our test runs. We need a retry mechanism.
+
+[12:30] Sarah: Agreed. I'll raise a Change Request for the onboarding module. James, please document the API issue as a RAID risk.
+
+[15:00] Tom: Budget-wise, client is okay with a 10% buffer for the scope change.
+
+[18:45] Sarah: Next steps — Priya to update the BRD, James to fix the API connector, I'll send the CR by EOD Friday.
+
+[20:00] Meeting ended.
